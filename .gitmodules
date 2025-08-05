@@ -1,0 +1,6 @@
+[submodule "chore-cycle-backend"]
+	path = chore-cycle-backend
+	url = https://github.com/harshithlanka3/chore-cycle-backend
+[submodule "chore-cycle"]
+	path = chore-cycle
+	url = https://github.com/harshithlanka3/chore-cycle
